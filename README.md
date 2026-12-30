@@ -1,1 +1,1 @@
-# WindMillCSJAdapter-spm
+# WindMillCSJAdapter
